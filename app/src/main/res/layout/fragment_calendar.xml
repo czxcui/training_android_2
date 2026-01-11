@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white"
+    >
+
+    <TextView
+        android:id="@+id/tv_date_lablel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:text="日程管理"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <com.prolificinteractive.materialcalendarview.MaterialCalendarView
+        android:id="@+id/calendarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:mcv_selectionColor="@color/teal_200"
+        app:mcv_showOtherDates="all"
+        app:mcv_tileSize="40dp"
+        app:mcv_headerTextAppearance="@style/TextAppearance.AppCompat.Medium"
+        app:mcv_weekDayTextAppearance="@style/TextAppearance.AppCompat.Small"
+
+ />
+
+    <TextView
+        android:id="@+id/tv_selected_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="@color/teal_200"
+        android:textStyle="bold"
+        android:paddingBottom="8dp"
+        android:gravity="center"
+        android:text="当前日期："
+        />
+
+    <EditText
+        android:id="@+id/et_todo"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="10dp"
+        android:gravity="top|start"
+        android:hint="记录今天要做什么..."
+        android:minHeight="100dp"
+        android:padding="10dp" />
+    <Button
+        android:id="@+id/btn_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="保存记录"
+        android:backgroundTint="@color/teal_200"
+        />
+</LinearLayout>
